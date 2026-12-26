@@ -610,7 +610,6 @@ fingerprint,ipaddr,port,stix_pattern,label_name,label_color,marking_type,marking
 3AF7BEF727941B4B9034DE085807CEAB454D532B,2a0b:f4c2:2::58,10058,[ipv6-addr:value = '2a0b:f4c2:2::58' AND network-traffic:src_port = 10058],tor,#57C101,TLP,TLP:CLEAR,1
 3B4AFFDED31140654F61038AF0744F9A2B304BAF,2602:f81c:83:210::216,587,[ipv6-addr:value = '2602:f81c:83:210::216' AND network-traffic:src_port = 587],tor,#57C101,TLP,TLP:CLEAR,1
 3B69C900B74F0C15F510146B3F1094BB07856EB4,2620:7:6003::151,82,[ipv6-addr:value = '2620:7:6003::151' AND network-traffic:src_port = 82],tor,#57C101,TLP,TLP:CLEAR,1
-3BE447229A81739AC2CD4D97287ADA3A7B4A6548,2a14:c380:6f1:aaa::1,9001,[ipv6-addr:value = '2a14:c380:6f1:aaa::1' AND network-traffic:src_port = 9001],tor,#57C101,TLP,TLP:CLEAR,1
 3BFF17151819A5F45EE26479AB14DBBE6B5B440D,2602:f7d8:0:1337::111,443,[ipv6-addr:value = '2602:f7d8:0:1337::111' AND network-traffic:src_port = 443],tor,#57C101,TLP,TLP:CLEAR,1
 3C31562B68E46F810E5A257AFCBAAD6CDE65A35A,2a09:61c0::46,1984,[ipv6-addr:value = '2a09:61c0::46' AND network-traffic:src_port = 1984],tor,#57C101,TLP,TLP:CLEAR,1
 3C69CABFB4C1827E83769402EBC9885F3F8F4BF1,2620:7:6003::ffff:c759:e64c,85,[ipv6-addr:value = '2620:7:6003::ffff:c759:e64c' AND network-traffic:src_port = 85],tor,#57C101,TLP,TLP:CLEAR,1
